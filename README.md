@@ -2,6 +2,8 @@
 
 A browser-based grand strategy game: pick a country in 1936 and lead it through the war. Playable in Turkish and English.
 
+**Live demo:** [https://iron-front-1936.vercel.app](https://iron-front-1936.vercel.app)
+
 ## How to run
 
 Open `index.html` in a browser, or serve the folder statically (e.g. `python3 -m http.server`).
